@@ -1,0 +1,9 @@
+.index {
+    background-color: palegreen;
+    color: darkgrey;
+    height: 140px;
+    width: 150px;
+    margin: auto;
+    border: 5px palevioletred solid;
+    text-align: center;
+}
